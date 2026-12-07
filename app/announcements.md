@@ -1,8 +1,9 @@
-# Wartungsarbeiten beendet!
+# 🎄 Frohen 2. Advent 🎄 
 
-## Hey Spieler,
+## Hey liebe <@&1432699764742557726>,
 
-Die Wartungsarbeiten sind beendet und die Preshow startet JETZT!!
+Wir wünschen allen einen frohen 2. Advent!
+-# Puhhh... die Hälfte der Adventszeit ist schonwieder vorbei.....
 
-Komm jetzt auf **PixelHide.net**!
-- Crafii9
+Wer weiß was heute im Adventskalender ist 👀 .
+**Das PixelHide-Team**
