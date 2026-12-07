@@ -1,6 +1,6 @@
 # 🎄 Frohen 2. Advent 🎄 
 
-## Hey liebe <@&1432699764742557726>,
+## Hey liebe Spieler,
 
 Wir wünschen allen einen frohen 2. Advent!
 -# Puhhh... die Hälfte der Adventszeit ist schonwieder vorbei.....
