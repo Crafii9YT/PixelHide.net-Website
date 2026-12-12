@@ -1,12 +1,17 @@
-# ⏰ Noch 30 Minuten! ⏰
+# 💸 Das Economy Update 💸
 
 ## Hey liebe Spieler,
 
-Die letzten 30 Minuten bis zum Release des Economy Update's sind angebrochen!
+Das Economy Update ist da! Es bringt verschiedene Neuerungen, Veränderungen sowie Bugfixes.
 
-Macht euch bereit auf den Release und einige Comebacks! Und vergesst natürlich nicht um 18 Uhr beim Update Release dabei zu sein!
+Das Highlight des Updates ist wohl das Comeback des **Auktionshauses**. Dieses ist nun wieder am Spawn sowie mit /ah verfügbar.
 
-**Wartungsarbeiten:** Das Netzwerk ist ab jetzt bis 17:55 in Wartungsarbeiten.
+Und natürlich gibt's auch noch mehr. Was könnte es wohl sein?
+**Genau!** Ein neuer ***Marktplatz***!
 
-Wir sind ready!
+Es gibt jetzt sogut wie **JEDES ITEM** im Shop. Der neue Markt ist mit /markt oder /marktplatz verfügbar.
+
+Dieses Update hilft es uns, die Economy auf ein weiteres Level zu bringen!
+
+Weitere Updates kommen natürlich auch! Aber das ist wohl das letzte vor dem Serverumzug...
 **Das PixelHide-Team**
