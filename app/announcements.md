@@ -1,9 +1,10 @@
-# 🎄 Frohen 2. Advent 🎄 
+# ⏰ Noch 5 Stunden! ⏰
 
 ## Hey liebe Spieler,
 
-Wir wünschen allen einen frohen 2. Advent!
--# Puhhh... die Hälfte der Adventszeit ist schonwieder vorbei.....
+Die letzten 5 Stunden bis zum Release des Economy Updates.
 
-Wer weiß was heute im Adventskalender ist 👀 .
+Macht euch bereit auf den Release und einige Comebacks! Und vergesst natürlich nicht um 18 Uhr beim Update Release dabei zu sein!
+
+Wir sind ready!
 **Das PixelHide-Team**
